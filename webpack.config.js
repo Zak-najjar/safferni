@@ -24,7 +24,7 @@ export default {
     },
     hot: false,
     compress: true,
-    port: 9000,
+    port: 9005,
     open: true,
     devMiddleware: {
       writeToDisk: true,
